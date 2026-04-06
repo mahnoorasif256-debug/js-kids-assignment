@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>js kids assignm</title>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+<link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+
+
+          <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    
+
+<!-- navbar start -->
+
+
+<nav class=" mynav navbar navbar-expand-lg  ">
+  <div class="container-lg">
+
+    <a class="navbar-brand fs-1  " href="#"  style="color:aliceblue;">✏️Math <span class=" gg">G</span>alaxy🪐</a>
+
+        <a href="./index.html" class="btn  rounded-pill">🏠 Home </a>
+ 
+  
+  </div>
+</nav>
+
+<!-- navbar  end -->
+
+
+
+<script>
+
+let computer = Math.floor(Math.random()* 10) + 1;
+
+let user = +prompt("Guess a number into 1 & 10 range")
+
+if(isNaN(user) || user === 0){
+alert("Please enter a valid number!")
+
+  document.writeln(` <div class="card kids mt-5 mx-auto animate__backInUp animate__animated col-11 col-md-6 col-lg-4">
+            <img src="./images/page.gif" class="card-img-top img-fluid" alt="error">
+            <div class="card-body">
+                <h5 class="card-title mt-2 text-center">Invalid range!</h5>
+            <p class="card-text text-center text-muted">Please enter a valid number!</p>
+            </div>
+        </div>     
+
+`)    
+
+
+
+
+}else if(user === computer){
+document.writeln(` <div class="card kids mt-5 mx-auto animate__backInUp animate__animated col-11 col-md-6 col-lg-4">
+            <img src="./images/yahoo.gif" class="card-img-top img-fluid" alt="error">
+            <div class="card-body">
+                <h5 class="card-title mt-2 text-center">Congrats!</h5>
+             <p class="card-text text-center text-muted">you Win! </p>
+            </div>
+        </div>     
+
+`)
+}else{
+        document.writeln(` <div class="card kids mt-5 mx-auto animate__backInUp animate__animated col-11 col-md-6 col-lg-4">
+            <img src="./images/you.gif" class="card-img-top img-fluid" alt="error">
+            <div class="card-body">
+                <h5 class="card-title mt-2 text-center">Wrong Guess!</h5>
+            <p class="card-text text-center text-muted">you need to try!</p>
+            </div>
+        </div>     
+
+`)    
+}
+
+
+
+</script>
+
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+
+
+</body>
+</html>
+
+
