@@ -33,7 +33,7 @@
 <!-- navbar  end -->
 
 
-<script>
+<!-- <script>
 
 let num = +prompt("Enter a number in fizzbuzz challenge!");
 
@@ -81,11 +81,80 @@ document.writeln(`
 }
 
 
+
+if(){
+
+}else if(){
+
+}else if(){
+
+}else if(){
+
+}
+
+
+
+</script> -->
+
+
+
+<script>
+
+  let input = prompt("Enter a number in fizzbuzz challenge!");
+
+  
+  if (input === null || input.trim() === "") {
+    document.writeln(`
+        <div class="card kids mt-5 mx-auto animate__animated animate__backInUp col-11 col-md-6 col-lg-4">
+            <img src="./images/clapping.webp" class="card-img-top img-fluid" alt="error">
+            <div class="card-body text-center">
+                <h5 class="card-title">Invalid Range!</h5>
+                <p class="card-text text-muted">Please enter a number first!</p>
+            </div>
+        </div>`);
+  } else {
+  
+    let num = Number(input);
+
+    if (num === 0) {
+   
+        document.writeln(`<h2 class="text-center mt-5">Zero is not allowed!</h2>`);
+    } else if (num % 3 === 0 && num % 5 === 0) {
+      document.writeln(`
+        <div class="card kids mt-5 mx-auto animate__backInUp animate__animated col-11 col-md-6 col-lg-4">
+            <img src="./images/girli.gif" class="card-img-top img-fluid" alt="error">
+            <div class="card-body">
+                <h5 class="card-title mt-2 text-center">you win fizzbuzz!</h5>
+            </div>
+        </div>`);
+    } else if (num % 3 === 0) {
+      document.writeln(`
+        <div class="card kids mt-5 mx-auto animate__backInUp animate__animated col-11 col-md-6 col-lg-4">
+            <img src="./images/win.gif" class="card-img-top img-fluid" alt="error">
+            <div class="card-body">
+                <h5 class="card-title mt-2 text-center">you win fizz!</h5>
+            </div>
+        </div>`);
+    } else if (num % 5 === 0) {
+      document.writeln(`
+        <div class="card kids mt-5 mx-auto animate__backInUp animate__animated col-11 col-md-6 col-lg-4">
+            <img src="./images/du.gif" class="card-img-top img-fluid" alt="error">
+            <div class="card-body">
+                <h5 class="card-title mt-2 text-center">you win buzz!</h5>
+            </div>
+        </div>`);
+    } else {
+      document.writeln(`
+        <div class="card kids mt-5 mx-auto animate__animated animate__backInUp col-11 col-md-6 col-lg-4">
+            <img src="./images/clapping.webp" class="card-img-top img-fluid" alt="error">
+            <div class="card-body text-center">
+                <h5 class="card-title">Not a FizzBuzz Number!</h5>
+                <p class="card-text text-muted">Try with 3, 5, 15 etc.</p>
+            </div>
+        </div>`);
+    }
+  }
 </script>
-
-
-
-
 
 
 
